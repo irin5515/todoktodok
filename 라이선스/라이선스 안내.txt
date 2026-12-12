@@ -1,0 +1,59 @@
+﻿토독토독 라이선스 안내
+
+토독토독은 하늘키보드(HaneulKeyboard)를 바탕으로 만든 윈도우용 한글 입력기입니다.
+하늘키보드의 공식 윈도우판은 아닙니다.
+
+[원작]
+HaneulKeyboard (하늘키보드)
+Copyright (c) 2026 Hyunjin Cho
+https://github.com/Hyunjin-Cho/HaneulKeyboard
+Apache License 2.0 (원문: LICENSE.txt, 원작자 고지: NOTICE-원본.txt)
+예전 MIT 배포분의 고지: HaneulKeyboard-MIT-legacy.txt
+
+[바꾼 점] 2026-12, @tt_5515
+- macOS용 Swift 코드(한글 조합, 영어 판정, 조사 처리, 발음 변환)를 윈도우용 C++로 옮겼습니다.
+- macOS 입력기 부분을 빼고 윈도우 입력기(TSF) 부분을 새로 만들었습니다.
+- 설정 화면과 설치 프로그램을 새로 만들었습니다.
+- 변환 단축키 직접 등록처럼 일부 기능을 윈도우에 맞게 새로 만들거나 바꿨습니다.
+- macOS에 들어 있는 영어 사전 대신 english_extra.txt를 넣었습니다.
+
+[코드의 라이선스]
+토독토독의 코드는 Apache License 2.0을 따릅니다. 원문은 LICENSE.txt에 있습니다.
+아래 사전과 부품은 각자의 라이선스를 그대로 따릅니다.
+
+[사전]
+한국어 단어 (korean_words.txt)
+  국립국어원 우리말샘 https://opendict.korean.go.kr
+  CC BY-SA 2.0 KR https://creativecommons.org/licenses/by-sa/2.0/kr/
+  하늘키보드가 표제어만 골라 가공한 파일을 그대로 씁니다.
+
+영어 기본 단어 (english_common.txt, english_bundled.txt의 일부)
+  New General Service List, Browne, C., Culligan, B. & Phillips, J. https://www.newgeneralservicelist.com
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  하늘키보드가 정렬하고 골라 가공한 파일을 그대로 씁니다.
+
+영어 합본 (english_bundled.txt)
+  NGSL (CC BY-SA 4.0, 위와 같음)
+  SCOWL/ESDB, Copyright 2000-2026 by Kevin Atkinson http://wordlist.aspell.net (고지 원문: 사전출처-원본.md)
+  GeoNames https://www.geonames.org (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/)
+  Wikidata https://www.wikidata.org (CC0 1.0)
+  미국 인구조사국 성씨, 미국 사회보장국 이름 (퍼블릭 도메인)
+  하늘키보드가 합쳐 가공한 파일을 그대로 씁니다.
+
+영어 추가 단어 (english_extra.txt)
+  Hunspell en_US 2020.12.07 (SCOWL, Copyright Kevin Atkinson 외). 고지 원문: README_en_US.txt
+  위 사전들에 없는 단어만 골라 펼쳤습니다.
+
+영어 보충 단어와 발음 사전 (english_supplement.txt, phonetic.txt)
+  하늘키보드에서 가져왔습니다. phonetic.txt는 윈도우판에서 읽기 쉽게 형식을 바꿨습니다.
+
+사전 출처의 전체 설명은 사전출처-원본.md에 있습니다(글꼴처럼 토독토독에 없는 항목도 적혀 있습니다).
+CC BY-SA 사전을 고쳐서 나눠 줄 때는 같은 라이선스를 유지해야 합니다.
+
+[프로그램에 함께 들어간 부품]
+LLVM 런타임(libc++ 등): Apache License 2.0 with LLVM Exceptions (LLVM-LICENSE.txt)
+MinGW-w64 런타임: MinGW-w64-runtime.txt
+winpthreads: winpthreads.txt
+
+[보증]
+이 프로그램은 있는 그대로 제공하며 어떤 보증도 하지 않습니다.
