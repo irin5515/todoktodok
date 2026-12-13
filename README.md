@@ -6,7 +6,7 @@
 
 `메ㅔㅣㄷ` + Space → `apple`
 
-![토독토독](cover.png)
+![토독토독 첫 화면: 메ㅔㅣㄷ를 치면 apple로 바뀝니다](images/1-first.png)
 
 ## 받기
 
@@ -19,6 +19,14 @@
 서명이 없는 개인 제작 프로그램이라 윈도우 경고가 뜰 수 있습니다. **추가 정보 > 실행**을 누르면 설치됩니다.
 
 64비트 윈도우 10과 11용입니다. ARM 컴퓨터에서는 쓸 수 없습니다.
+
+## 한눈에 보기
+
+![영어 단어만 골라서 바꾸는 예](images/2-examples.png)
+![잘못 바뀌면 Shift+Space로 되돌리기](images/3-undo.png)
+![설정 창의 기본, 단어, 세부 기능 화면](images/4-settings.png)
+![설치 세 단계](images/5-install.png)
+![받기 전에 알아 둘 점](images/6-notes.png)
 
 ## 할 수 있는 일
 
