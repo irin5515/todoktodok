@@ -22,7 +22,7 @@
 
 ## 한눈에 보기
 
-![영어 단어만 골라서 바꾸는 예](images/2-examples.png)
+![잘못 친 단어만 골라서 바꾸는 예](images/2-examples.png)
 ![잘못 바뀌면 Shift+Space로 되돌리기](images/3-undo.png)
 ![설정 창의 기본, 단어, 세부 기능 화면](images/4-settings.png)
 ![설치 세 단계](images/5-install.png)
